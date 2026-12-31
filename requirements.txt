@@ -1,0 +1,8 @@
+numpy==2.6.0
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.10.7
+scikit-learn==1.8.0
+statsmodels==0.15.0
+notebook>=7,<8
+ipykernel
